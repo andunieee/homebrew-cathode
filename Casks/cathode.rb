@@ -1,6 +1,6 @@
 cask "cathode" do
-  version "0.5.4"
-  sha256 "7fab48495cf86ce415d592823235e682f2f565a40164f4016cdf57943364c4c4"
+  version "0.5.5"
+  sha256 "4ae5f59f6b571154d372f5466706acf91b8756cff8645250296ce619cea4c70b"
 
   url "https://github.com/andunieee/cathode/releases/download/v#{version}/cathode-macos-arm64-v#{version}.zip"
   name "Cathode"
